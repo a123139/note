@@ -7,7 +7,7 @@
 const notesConfig = [
     {
         "type": "folder",
-        "name": "C++训练营笔记",
+        "name": "C++训练营",
         "children": [
             {
                 "type": "file",
@@ -67,12 +67,67 @@ const notesConfig = [
     },
     {
         "type": "folder",
-        "name": "test",
+        "name": "知识点汇总-C++",
         "children": [
             {
                 "type": "file",
-                "name": "test.md",
-                "title": "test"
+                "name": "C++.md",
+                "title": "C++"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "知识点汇总-Linux",
+        "children": [
+            {
+                "type": "file",
+                "name": "Linux.md",
+                "title": "Linux"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "知识点汇总-mysql",
+        "children": [
+            {
+                "type": "file",
+                "name": "mysql.md",
+                "title": "mysql"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "知识点汇总-redis",
+        "children": [
+            {
+                "type": "file",
+                "name": "redis.md",
+                "title": "redis"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "知识点汇总-分布式",
+        "children": [
+            {
+                "type": "file",
+                "name": "疑惑.md",
+                "title": "疑惑"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "知识点汇总-计网",
+        "children": [
+            {
+                "type": "file",
+                "name": "计算机网络.md",
+                "title": "计算机网络"
             }
         ]
     }
