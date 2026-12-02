@@ -122,17 +122,6 @@ const notesConfig = [
     },
     {
         "type": "folder",
-        "name": "知识点汇总-Linux",
-        "children": [
-            {
-                "type": "file",
-                "name": "Linux.md",
-                "title": "Linux"
-            }
-        ]
-    },
-    {
-        "type": "folder",
         "name": "知识点汇总-redis",
         "children": [
             {

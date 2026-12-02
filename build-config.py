@@ -3,7 +3,7 @@ import os
 import json
 import argparse
 
-EXCLUDE_DIRS = {'.git', '.github', 'node_modules', '__pycache__', '.vscode', '.idea', '1C++施磊进阶课'}
+EXCLUDE_DIRS = {'.git', '.github', 'node_modules', '__pycache__', '.vscode', '.idea', '1C++施磊进阶课', '知识点汇总-Linux'}
 EXCLUDE_FILES = {'index.html', 'notes-config.js', '.gitignore', 'README.md', 'package.json'}
 
 
