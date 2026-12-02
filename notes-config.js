@@ -7,12 +7,67 @@
 const notesConfig = [
     {
         "type": "folder",
-        "name": "C++训练营",
+        "name": "2C++-知识点汇总",
+        "children": [
+            {
+                "type": "file",
+                "name": "C++.md",
+                "title": "C++"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "3C++补充笔记",
         "children": [
             {
                 "type": "file",
                 "name": "基础笔记.md",
                 "title": "基础笔记"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "4网络编程",
+        "children": [
+            {
+                "type": "file",
+                "name": "网络编程.md",
+                "title": "网络编程"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "5算法与数据结构",
+        "children": [
+            {
+                "type": "file",
+                "name": "算法数据结构-左.md",
+                "title": "算法数据结构 左"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "6分布式-知识点汇总",
+        "children": [
+            {
+                "type": "file",
+                "name": "疑惑.md",
+                "title": "疑惑"
+            }
+        ]
+    },
+    {
+        "type": "folder",
+        "name": "7mysql-知识点汇总",
+        "children": [
+            {
+                "type": "file",
+                "name": "mysql.md",
+                "title": "mysql"
             }
         ]
     },
@@ -67,17 +122,6 @@ const notesConfig = [
     },
     {
         "type": "folder",
-        "name": "知识点汇总-C++",
-        "children": [
-            {
-                "type": "file",
-                "name": "C++.md",
-                "title": "C++"
-            }
-        ]
-    },
-    {
-        "type": "folder",
         "name": "知识点汇总-Linux",
         "children": [
             {
@@ -89,34 +133,12 @@ const notesConfig = [
     },
     {
         "type": "folder",
-        "name": "知识点汇总-mysql",
-        "children": [
-            {
-                "type": "file",
-                "name": "mysql.md",
-                "title": "mysql"
-            }
-        ]
-    },
-    {
-        "type": "folder",
         "name": "知识点汇总-redis",
         "children": [
             {
                 "type": "file",
                 "name": "redis.md",
                 "title": "redis"
-            }
-        ]
-    },
-    {
-        "type": "folder",
-        "name": "知识点汇总-分布式",
-        "children": [
-            {
-                "type": "file",
-                "name": "疑惑.md",
-                "title": "疑惑"
             }
         ]
     },
